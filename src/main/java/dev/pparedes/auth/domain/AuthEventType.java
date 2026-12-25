@@ -1,0 +1,14 @@
+package dev.pparedes.auth.domain;
+
+public enum AuthEventType {
+    USER_REGISTERED,
+    LOGIN_SUCCEEDED,
+    LOGIN_FAILED,
+    LOGIN_BLOCKED_LOCKED,
+    ACCOUNT_LOCKED,
+    MFA_CHALLENGE_FAILED,
+    MFA_ENABLED,
+    TOKEN_REFRESHED,
+    REFRESH_TOKEN_REUSE_DETECTED,
+    LOGOUT
+}
