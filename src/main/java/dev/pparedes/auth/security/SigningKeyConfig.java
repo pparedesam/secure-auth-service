@@ -38,7 +38,7 @@ public class SigningKeyConfig {
             KeyPair pair = generate();
             publicKey = (RSAPublicKey) pair.getPublic();
             privateKey = (RSAPrivateKey) pair.getPrivate();
-            log.warn("No signing key configured: generated an ephemeral RSA key pair. "
+            log.warn("No signing key configured: created an ephemeral RSA key pair. "
                     + "Tokens will not survive a restart and replicas will not share keys.");
         }
         RSAKey key = new RSAKey.Builder(publicKey)

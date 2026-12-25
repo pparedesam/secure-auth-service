@@ -19,7 +19,7 @@ auth:
     access-token-ttl: 15m
     refresh-token-ttl: 7d
     # Optional PEM keys (AUTH_JWT_PRIVATE_KEY / AUTH_JWT_PUBLIC_KEY, e.g. file:/run/secrets/jwt.key).
-    # When not set, an ephemeral RSA key pair is generated at startup.
+    # When not set, an ephemeral RSA key pair is created at startup.
   lockout:
     max-attempts: 5
     duration: 15m

@@ -19,7 +19,7 @@ public record AuthProperties(Jwt jwt, Lockout lockout, Totp totp, BootstrapAdmin
      * @param issuer          value of the {@code iss} claim
      * @param accessTokenTtl  lifetime of access tokens (keep short, they cannot be revoked)
      * @param refreshTokenTtl lifetime of a refresh token family member
-     * @param privateKey      optional PKCS#8 PEM; when absent a key pair is generated at startup
+     * @param privateKey      optional PKCS#8 PEM; when absent a key pair is created at startup
      * @param publicKey       optional X.509 PEM matching {@code privateKey}
      */
     public record Jwt(String issuer, Duration accessTokenTtl, Duration refreshTokenTtl,
