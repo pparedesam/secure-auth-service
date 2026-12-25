@@ -1,0 +1,6 @@
+auth:
+  jwt:
+    issuer: http://test
+logging:
+  level:
+    root: WARN
